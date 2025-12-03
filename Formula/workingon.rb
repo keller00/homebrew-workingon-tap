@@ -1,8 +1,8 @@
 class Workingon < Formula
   desc "CLI to track what you're working on"
   homepage "https://github.com/keller00/workingon"
-  url "https://github.com/keller00/workingon/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "abd15f0f1416f2cb4844dbc40a590f853dbcef12342c62e8f6d4d7c0c19b5d0b"
+  url "https://github.com/keller00/workingon/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "3600f12a96e8f5687cb55522573618947580fe175badd1a498264e558481f8a3"
   license "MIT"
 
   livecheck do
