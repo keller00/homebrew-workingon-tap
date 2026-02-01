@@ -11,9 +11,9 @@ class Workingon < Formula
   end
 
   bottle do
-    root_url "https://github.com/keller00/homebrew-workingon-tap/releases/download/workingon-1.3.0"
-    sha256 cellar: :any,                 arm64_tahoe:  "2aeae9352f4aad8360aebcff48947da54ce5f5e2287f3229b1c5b8c7d92da92c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "a8477007e4700ad1f1e27cf0f65f5bd4f3ae715c1a2b23fd4ce7a3fba63eb4d3"
+    root_url "https://github.com/keller00/homebrew-workingon-tap/releases/download/workingon-1.4.1"
+    sha256 cellar: :any,                 arm64_tahoe:  "3ee1eb744bf1ff69e683ed0049829ef50bb0824661c9e0c1cab010abb22f5d47"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "bc231bf4640c6471a96528131b4e59ddccb182190f9bacaaa014485ee92fd22a"
   end
 
   depends_on "rust" => :build
